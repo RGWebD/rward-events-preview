@@ -1,0 +1,16 @@
+# R Ward Events (WR Event Center)
+> Full-service event planning, design and coordination with venue options, serving Hillsborough County, FL.
+
+Phone: (813) 753-6121
+Email: robinward@rwardevents.com
+Address: 1105 W Dr Martin Luther King Jr Blvd, Seffner, FL 33584
+
+## Pages
+- [Home](https://rgwebd.github.io/rward-events-preview/)
+- [Packages](https://rgwebd.github.io/rward-events-preview/packages.html)
+- [Weddings](https://rgwebd.github.io/rward-events-preview/weddings.html)
+- [Venue & Rentals](https://rgwebd.github.io/rward-events-preview/venue.html)
+- [About](https://rgwebd.github.io/rward-events-preview/about.html)
+- [Gallery](https://rgwebd.github.io/rward-events-preview/gallery.html)
+- [Reviews](https://rgwebd.github.io/rward-events-preview/reviews.html)
+- [Contact](https://rgwebd.github.io/rward-events-preview/contact.html)

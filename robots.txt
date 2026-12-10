@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+# Design preview
+Sitemap: https://rgwebd.github.io/rward-events-preview/sitemap.xml
